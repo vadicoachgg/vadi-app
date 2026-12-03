@@ -1,6 +1,7 @@
 {
-  "version": "4.0.0",
-  "downloadUrl": "https://github.com/vadicoachgg/vadi-app/releases/download/v4.0.0/Vadi-4.0.0-Windows.zip",
-  "releaseNotes": "Vadi v4.0.0 — D/F Sıçra tuşu koruma, 28+ ormancı ölçekli Çarp eşiği, F6/F7/F8 şeffaf HUD.",
-  "releasedAt": "2026-11-28"
+  "version": "4.1.0",
+  "sha256": "567A52CB20B5BB2343A4AE6D61A42F31A7010F3A6409E04E7BBF16F7DA61D66F",
+  "downloadUrl": "https://github.com/vadicoachgg/vadi-app/releases/download/v4.1.0/Vadi-4.1.0-Windows.zip",
+  "releaseNotes": "Vadi v4.1.0 — 173 Şampiyon Evrensel Rün/Build Uyarlaması, ARAM Tier List, 1v1 Koridor İstatistiği, Otomatik Güncelleyici & 5v5 Lobi Analizi.",
+  "releasedAt": "2026-12-03"
 }
